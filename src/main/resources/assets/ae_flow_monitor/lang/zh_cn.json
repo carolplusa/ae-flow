@@ -1,0 +1,11 @@
+{
+  "itemGroup.ae_flow_monitor": "AE 物流监控",
+  "item.ae_flow_monitor.item_flow_monitor": "物品流量监控器",
+  "item.ae_flow_monitor.rate_state_terminal": "速率状态终端",
+  "item.ae_flow_monitor.rate_emitter": "速率发射器",
+  "block.ae_flow_monitor.item_flow_monitor": "物品流量监控器",
+  "block.ae_flow_monitor.rate_state_terminal": "速率状态终端",
+  "block.ae_flow_monitor.rate_emitter": "速率发射器",
+  "gui.ae_flow_monitor.rate_emitter": "速率发信器",
+  "gui.ae_flow_monitor.item_flow_monitor": "流速监控器"
+}

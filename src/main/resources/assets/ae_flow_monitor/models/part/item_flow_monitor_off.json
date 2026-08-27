@@ -1,0 +1,33 @@
+{
+  "textures": {
+    "front": "ae_flow_monitor:part/item_flow_monitor_off",
+    "sides": "ae2:part/monitor_sides",
+    "back": "ae2:part/monitor_back",
+    "particle": "ae_flow_monitor:part/item_flow_monitor_off"
+  },
+  "elements": [
+    {
+      "from": [2, 2, 0],
+      "to": [14, 14, 2],
+      "faces": {
+        "north": { "texture": "#front" },
+        "south": { "texture": "#back" },
+        "east": { "texture": "#sides" },
+        "west": { "texture": "#sides" },
+        "up": { "texture": "#sides" },
+        "down": { "texture": "#sides" }
+      }
+    },
+    {
+      "from": [4, 4, 2],
+      "to": [12, 12, 3],
+      "faces": {
+        "down": { "texture": "#sides" },
+        "up": { "texture": "#sides" },
+        "south": { "texture": "#back" },
+        "east": { "texture": "#sides" },
+        "west": { "texture": "#sides" }
+      }
+    }
+  ]
+}

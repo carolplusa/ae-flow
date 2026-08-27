@@ -1,0 +1,6 @@
+{
+  "parent": "ae_flow_monitor:item/display_base",
+  "textures": {
+    "front": "ae_flow_monitor:part/item_flow_monitor_off"
+  }
+}

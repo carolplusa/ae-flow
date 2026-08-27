@@ -1,0 +1,78 @@
+plugins {
+    id 'net.minecraftforge.gradle' version '[6.0,6.2)'
+    //@MANUAL_REVIEW: mixin plugin version is tied to your ForgeGradle version
+    id 'org.spongepowered.mixin' version '0.7.+'
+}
+
+version = '0.1.0'
+group = 'com.aeflowmonitor'
+base {
+    archivesName = 'ae-flow-monitor'
+}
+
+java {
+    toolchain.languageVersion = JavaLanguageVersion.of(17)
+}
+
+minecraft {
+    mappings channel: 'official', version: '1.20.1'
+
+    runs {
+        client {
+            workingDirectory project.file('run')
+            property 'forge.logging.markers', 'REGISTRIES'
+            property 'forge.logging.console.level', 'debug'
+            mods {
+                ae_flow_monitor {
+                    source sourceSets.main
+                }
+            }
+        }
+
+        server {
+            workingDirectory project.file('run')
+            property 'forge.logging.markers', 'REGISTRIES'
+            property 'forge.logging.console.level', 'debug'
+            mods {
+                ae_flow_monitor {
+                    source sourceSets.main
+                }
+            }
+        }
+    }
+}
+
+repositories {
+    maven { url = 'https://maven.minecraftforge.net/' }
+    maven { url = 'https://maven.aliyun.com/repository/public' }
+    maven { url = 'https://maven.aliyun.com/repository/central' }
+    maven { url = 'https://cursemaven.com' }
+    maven { url = 'https://api.modrinth.com/maven' }
+    maven { url = 'https://maven.blamejared.com' }
+    mavenCentral()
+}
+
+dependencies {
+    minecraft "net.minecraftforge:forge:${minecraft_version}-${forge_version}"
+
+    // AE2 is a REQUIRED dependency. CurseForge file id 7148487 = 15.4.10 for 1.20.1.
+    implementation fg.deobf('curse.maven:ae2-223794:7148487')
+
+    // GuideME is required by this AE2 build; Modrinth version 20.1.15 satisfies [20.1.7,20.2.0).
+    implementation fg.deobf('maven.modrinth:guideme:20.1.15')
+
+    // JEI (compile+runtime): 让发射器过滤槽支持 JEI 拖放，参考 ME 发信器交互。
+    implementation fg.deobf('mezz.jei:jei-1.20.1-forge:15.2.0.27')
+
+    //@MANUAL_REVIEW: mixin annotation processor; required if you keep @Inject mixins
+    annotationProcessor 'org.spongepowered:mixin:0.8.5:processor'
+}
+
+mixin {
+    add sourceSets.main, 'mixins.ae_flow_monitor.refmap.json'
+    config 'mixins.ae_flow_monitor.json'
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+}

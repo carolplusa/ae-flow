@@ -1,0 +1,44 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+issueTrackerURL=""
+# Mod logo is shipped in the jar (src/main/resources/ae_flow_monitor.png).
+logoFile="ae_flow_monitor.png"
+
+[[mods]]
+modId="ae_flow_monitor"
+version="${file.jarVersion}"
+displayName="AE Flow Monitor"
+description="""
+Event-based flow observation for AE2 ME-Grid.
+
+Components:
+- ItemFlowMonitor: part-side monitor with rate alarms (chat + log).
+- Rate-StateTerminal: cable part showing real-time flow rates, stock and source lists.
+- Rate-Emitter: cable part emitting boolean redstone based on rate thresholds.
+
+Observation is mixin-based and read-only; original AE2 game logic is never modified.
+"""
+authors=""
+credits=""
+
+[[dependencies.ae_flow_monitor]]
+modId="forge"
+mandatory=true
+versionRange="[47,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.ae_flow_monitor]]
+modId="ae2"
+mandatory=true
+versionRange="[15.0.14,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.ae_flow_monitor]]
+modId="guideme"
+mandatory=true
+versionRange="[20.1.7,20.2.0)"
+ordering="NONE"
+side="BOTH"

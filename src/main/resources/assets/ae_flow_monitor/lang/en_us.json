@@ -1,0 +1,11 @@
+{
+  "itemGroup.ae_flow_monitor": "AE Flow Monitor",
+  "item.ae_flow_monitor.item_flow_monitor": "Item Flow Monitor",
+  "item.ae_flow_monitor.rate_state_terminal": "Rate State Terminal",
+  "item.ae_flow_monitor.rate_emitter": "Rate Emitter",
+  "block.ae_flow_monitor.item_flow_monitor": "Item Flow Monitor",
+  "block.ae_flow_monitor.rate_state_terminal": "Rate State Terminal",
+  "block.ae_flow_monitor.rate_emitter": "Rate Emitter",
+  "gui.ae_flow_monitor.rate_emitter": "Rate Emitter",
+  "gui.ae_flow_monitor.item_flow_monitor": "Item Flow Monitor"
+}

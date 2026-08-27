@@ -1,0 +1,12 @@
+{
+  "required": false,
+  "package": "com.aeflowmonitor.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "refmap": "mixins.ae_flow_monitor.refmap.json",
+  "minVersion": "0.8",
+  "mixins": [
+    "IMemoryMixin"
+  ],
+  "client": [],
+  "server": []
+}

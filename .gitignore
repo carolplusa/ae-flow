@@ -1,0 +1,29 @@
+# 忽略文件：AE Flow Monitor
+run/
+out/
+build/
+.gradle/
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+bin/
+logs/
+crash-reports/
+
+# Codex 本地会话数据
+.codex/
+
+# 开发/发布过程中的临时文件
+.tmp*
+_tmp*/
+*.diff
+*.orig
+*.rej
+
+# 根目录历史遗留的参考/暂存副本（正式资源全部位于 src/main/resources）
+/assets/
+/net/
+/patches/

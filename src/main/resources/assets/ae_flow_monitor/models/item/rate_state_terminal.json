@@ -1,0 +1,28 @@
+{
+  "parent": "ae_flow_monitor:item/display_base",
+  "textures": {
+    "front": "ae_flow_monitor:part/rate_state_terminal_base",
+    "front_bright": "ae_flow_monitor:part/rate_state_terminal_arrow"
+  },
+  "elements": [
+    {
+      "name": "Arrow",
+      "from": [
+        2,
+        2,
+        8
+      ],
+      "to": [
+        14,
+        14,
+        9
+      ],
+      "faces": {
+        "north": {
+          "texture": "#front_bright",
+          "tintindex": 3
+        }
+      }
+    }
+  ]
+}

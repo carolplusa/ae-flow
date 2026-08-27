@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "XGX",
+    "RGR",
+    "XXX"
+  ],
+  "key": {
+    "X": { "tag": "ae2:glass_cable" },
+    "G": { "item": "ae2:quartz_glass" },
+    "R": { "item": "minecraft:redstone" }
+  },
+  "result": {
+    "item": "ae_flow_monitor:rate_state_terminal"
+  }
+}
